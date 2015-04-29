@@ -5,9 +5,36 @@ For instance:
 ## Scenario One: Employee Applies for City Business License
 Employee of a business uses identity credential to login to their City website and apply for a license to serve liquor in the commercial establishment where they work.
 
-* Roles:
+* Roles:  
+
+**Role of Employee who Applies for the License** 
+
+**Role of Identity Provider** 
+
+**Role of City Office Issuing License** 
+
+**Role of Other Governmental Agencies Queried About the Employee by Licensing Office** 
+
 
 * Transactions:
+
+**Application for Liquor License is a Transaction Between Employee and City Department** 
+
+**Criminal Records Check is a Transaction Between the City Department and Criminal Justice Agency** 
+
+**Login With Federated Identity Credential is a Transaction Between City Department (as RP) and the IdP (as IdP).  [This is two step transaction first with the RP and second the user and the IdP to auth the RP to use the credential]** 
+
+**Employee Consent to conduct a Criminal Records Check is a Transaction Between Employee the Criminal Justice Agency (holds the records) and the City Department (authorized to access the records). ** 
+
+
+**Application for Liquor License is a Transaction Between Employee and City Department** 
+
+
+**Role of Identity Provider** 
+
+**Role of City Office Issuing License** 
+
+**Role of Other Governmental Agencies Queried About the Employee by Licensing Office** 
 
 * Data:
 
