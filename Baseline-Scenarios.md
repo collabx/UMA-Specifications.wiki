@@ -5,7 +5,7 @@ For instance:
 # Scenario One: Employee Applies for City Business License
 Employee of a business uses identity credential to login to their City website and apply for a license to serve liquor in the commercial establishment where they work.
 
-## Roles:  
+### Roles:  
 
 | Letter | Role Name | Notes |
 |--------|-----------|-------------|
@@ -17,7 +17,7 @@ Employee of a business uses identity credential to login to their City website a
 
  
 
-## Transactions:
+### Transactions:
 
 1. Application for Liquor License is a Transaction Between Employee and City Department 
 
@@ -27,33 +27,33 @@ Employee of a business uses identity credential to login to their City website a
 
 4. Employee Consent to conduct a Criminal Records Check is a Transaction Between Employee the Criminal Justice Agency (holds the records) and the City Department (authorized to access the records). 
 
-## Data:
+### Data:
 
-## Systems: 
+### Systems: 
 
 # Scenario Two: Individual eCommerce Purchase of Goods
 Individual consumer logs into eCommerce site to purchase a book which is shipped to the ship-to address associated with their login. 
 
-## Roles:
+### Roles:
 
-## Transactions:
+### Transactions:
 
-## Data:
+### Data:
 
-## Systems: 
+### Systems: 
 
 # Scenario Three: Healthcare  
 Healthcare related scenario reflecting the UMA and HEART Workgroup intended contexts.
 
 Person request that their primary doctors office send their records to a specialist.
 
-## Roles:
+### Roles:
 
-## Transactions:
+### Transactions:
 
-## Data:
+### Data:
 
-## Systems: 
+### Systems: 
 
 -----
 # Parking Lot:
