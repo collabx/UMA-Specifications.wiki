@@ -7,6 +7,13 @@ Employee of a business uses identity credential to login to their City website a
 
 ## Roles:  
 
+| Letter | Role Name | Description |
+|--------|-----------|-------------|
+|   A    | Employee | |
+|   B    | Identity Provider | |
+|   C    | City Office Issuing License | RA |
+|   D    | Governmental Agencies Queried | |
+
 **Role of Employee who Applies for the License** 
 
 **Role of Identity Provider** 
