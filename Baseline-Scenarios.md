@@ -19,13 +19,13 @@ Employee of a business uses identity credential to login to their City website a
 
 ## Transactions:
 
-**Application for Liquor License is a Transaction Between Employee and City Department** 
+1. Application for Liquor License is a Transaction Between Employee and City Department 
 
-**Criminal Records Check is a Transaction Between the City Department and Criminal Justice Agency** 
+2. Criminal Records Check is a Transaction Between the City Department and Criminal Justice Agency 
 
-**Login With Federated Identity Credential is a Transaction Between City Department (as RP) and the IdP (as IdP).  [This is two step transaction first with the RP and second the user and the IdP to auth the RP to use the credential]** 
+3. Login With Federated Identity Credential is a Transaction Between City Department (as RP) and the IdP (as IdP).  [This is two step transaction first with the RP and second the user and the IdP to auth the RP to use the credential] 
 
-**Employee Consent to conduct a Criminal Records Check is a Transaction Between Employee the Criminal Justice Agency (holds the records) and the City Department (authorized to access the records). ** 
+4. Employee Consent to conduct a Criminal Records Check is a Transaction Between Employee the Criminal Justice Agency (holds the records) and the City Department (authorized to access the records). 
 
 ## Data:
 
