@@ -2,7 +2,8 @@ The idea is to find simplest possible scenarios that demonstrate the basic roles
 
 For instance:
 
-Scenario One:  Employee of a business uses identity credential to login to their City website and apply for a license to serve liquor in the commercial establishment where they work.
+## Scenario One: Employee Applies for City Business License
+Employee of a business uses identity credential to login to their City website and apply for a license to serve liquor in the commercial establishment where they work.
 
 * Roles:
 
@@ -12,7 +13,8 @@ Scenario One:  Employee of a business uses identity credential to login to their
 
 * Systems: 
 
-Scenario Two: Individual consumer logs into eCommerce site to purchase a book which is shipped to the ship-to address associated with their login. 
+## Scenario Two: Individual eCommerce Purchase of Goods
+Individual consumer logs into eCommerce site to purchase a book which is shipped to the ship-to address associated with their login. 
 
 * Roles:
 
@@ -22,7 +24,7 @@ Scenario Two: Individual consumer logs into eCommerce site to purchase a book wh
 
 * Systems: 
 
-Scenario Three: Healthcare.  
+## Scenario Three: Healthcare  
 Healthcare related scenario reflecting the UMA and HEART Workgroup intended contexts.
 
 * Roles:
