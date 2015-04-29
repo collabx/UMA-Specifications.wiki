@@ -15,13 +15,7 @@ Employee of a business uses identity credential to login to their City website a
 |   C    | City Office Issuing License | requesting party |
 |   D    | Other Governmental Agencies Queried About the Employee by Licensing Office | |
 
-**Role of Employee who Applies for the License** 
-
-**Role of Identity Provider** 
-
-**Role of City Office Issuing License** 
-
-**Role of Other Governmental Agencies Queried About the Employee by Licensing Office** 
+ 
 
 ## Transactions:
 
