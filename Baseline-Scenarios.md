@@ -7,12 +7,12 @@ Employee of a business uses identity credential to login to their City website a
 
 ## Roles:  
 
-| Letter | Role Name | Description |
+| Letter | Role Name | UMA Core |
 |--------|-----------|-------------|
-|   A    | Employee | |
+|   A    | Employee who Applies for the License | resource owner |
 |   B    | Identity Provider | |
-|   C    | City Office Issuing License | RA |
-|   D    | Governmental Agencies Queried | |
+|   C    | City Office Issuing License | requesting party |
+|   D    | Other Governmental Agencies Queried About the Employee by Licensing Office | |
 
 **Role of Employee who Applies for the License** 
 
