@@ -4,6 +4,14 @@ For instance:
 
 1.  Employee of a business uses identity credential to login to their City website and apply for a license to serve liquor in the commercial establishment where they work.
 
+* Roles:
+
+* Transactions:
+
+* Data:
+
+* Systems: 
+
 2. Individual consumer logs into eCommerce site to purchase a book which is shipped to the ship-to address associated with their login. 
 
 * Roles:
