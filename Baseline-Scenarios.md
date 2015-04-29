@@ -27,6 +27,8 @@ Individual consumer logs into eCommerce site to purchase a book which is shipped
 ## Scenario Three: Healthcare  
 Healthcare related scenario reflecting the UMA and HEART Workgroup intended contexts.
 
+Person request that their primary doctors office send their records to a specialist.
+
 * Roles:
 
 * Transactions:
