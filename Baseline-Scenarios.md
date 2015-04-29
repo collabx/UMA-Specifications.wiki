@@ -9,11 +9,11 @@ Employee of a business uses identity credential to login to their City website a
 
 | Letter | Role Name | Notes |
 |--------|-----------|-------------|
-|   A    | Individual natural person who Applies for the License |   |
-|   A    | UMA Core: resource owner | |
-|   B    | Identity Provider | |
-|   C    | City Office Issuing License | requesting party |
-|   D    | Other Governmental Agencies Queried About the Employee by Licensing Office | |
+|   A    | Individual natural person who Applies for the License |  Technical |
+|   A    | UMA Core: resource owner | Technical |
+|   B    | Identity Provider | Technical |
+|   C    | City Office Issuing License | Business |
+|   D    | Other Governmental Agencies Queried About the Employee by Licensing Office | Business |
 
  
 
